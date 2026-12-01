@@ -153,7 +153,7 @@ export const contentEn: Content = {
     line: `${pt.brand.name} · Demo page`,
     creditBefore: "Page created by",
     creditQuestion: "want a sales page like this?",
-    creditLink: "Talk to me",
+    creditLink: "See my portfolio",
     whatsappMessage: "Hi! I saw the Confeitaria Lucrativa page and I'd like a sales page like this.",
   },
 };

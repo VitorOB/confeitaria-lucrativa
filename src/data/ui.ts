@@ -10,6 +10,7 @@ const pt = {
   module: (n: number) => `Módulo ${n}`,
   or: "ou",
   whatsAppNote: "(abre o WhatsApp em nova aba)",
+  newTab: "(abre em nova aba)",
   namePlaceholder: "[NOME]",
   /** Espaço a preencher quando ainda não há o nome da professora. */
   teacherPlaceholder: { before: "Nome da", accent: "professora" },
@@ -25,6 +26,7 @@ const en: typeof pt = {
   module: (n: number) => `Module ${n}`,
   or: "or",
   whatsAppNote: "(opens WhatsApp in a new tab)",
+  newTab: "(opens in a new tab)",
   namePlaceholder: "[NAME]",
   teacherPlaceholder: { before: "Teacher's", accent: "name" },
   langSwitch: { short: "PT", label: "Ver em português", target: "pt" },

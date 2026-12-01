@@ -28,6 +28,8 @@ export const creator = {
   name: "Vitor Otávio",
   /** Só números, com DDI e DDD. Ex.: "5511999998888". */
   whatsapp: "5531993628211",
+  /** Portfólio de quem criou a página (link do crédito no rodapé). */
+  portfolio: "https://portfolio.vitorotavio.workers.dev",
 };
 
 /* ───────────────────────── Marca e SEO ───────────────────────── */
@@ -205,7 +207,7 @@ export const footer = {
   line: `${brand.name} · Página demonstrativa`,
   creditBefore: "Página criada por",
   creditQuestion: "quer uma página de vendas assim?",
-  creditLink: "Fale comigo",
+  creditLink: "Veja meu portfólio",
   whatsappMessage: "Oi! Vi a página da Confeitaria Lucrativa e quero uma página de vendas assim.",
 };
 

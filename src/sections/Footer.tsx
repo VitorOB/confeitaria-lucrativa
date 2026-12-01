@@ -2,16 +2,10 @@ import { creator } from "../data/content";
 import { useContent } from "../i18n/lang";
 import { Fill } from "../components/Text";
 
-function whatsappLink(message: string) {
-  const digits = creator.whatsapp.replace(/\D/g, "");
-  if (!digits) return "";
-  return `https://wa.me/${digits}?text=${encodeURIComponent(message)}`;
-}
-
 export function Footer() {
   const { c, t } = useContent();
   const { footer } = c;
-  const link = whatsappLink(footer.whatsappMessage);
+  const link = creator.portfolio.trim();
   const name = creator.name.trim() || t.namePlaceholder;
   return (
     // No celular, o espaço extra no fim reserva o lugar da barra de compra fixa.
@@ -28,7 +22,7 @@ export function Footer() {
               className="inline-flex min-h-[44px] items-center font-semibold text-pink underline underline-offset-4"
             >
               {footer.creditLink}
-              <span className="sr-only"> {t.whatsAppNote}</span>
+              <span className="sr-only"> {t.newTab}</span>
             </a>
           ) : (
             <span className="font-semibold text-ink">
